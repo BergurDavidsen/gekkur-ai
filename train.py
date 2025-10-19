@@ -12,14 +12,14 @@ def print_progress_bar(iteration, total, length=40):
     sys.stdout.flush()
     
 def train():
-    training_games = 1_000_000
+    training_games = 500_000
     
     steps = 100
     update_every = training_games//steps
     game = Game()
     player = Agent()
     q_table_file_name = "gekkur_values.json"
-    
+    #player.set_q_table(q_table_file_name)
     results = {}
 
     num_games = 500_000

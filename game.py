@@ -3,8 +3,8 @@ from player import Player
 
 class Game:
 
-    MAX_PRIZE = 500_000
-    MIN_PRIZE = 0
+    MAX_PRIZE = 333_333
+    MIN_PRIZE = 333_333
     def __init__(self):
         self.wheel = [20_000]*6*3 + [30_000]*2*3 + [40_000]*2*3 + [50_000]*3 + [self.MAX_PRIZE]*1 + [self.MIN_PRIZE]*2
         self.multiplier = 3
